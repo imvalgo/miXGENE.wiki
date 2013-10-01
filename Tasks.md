@@ -14,12 +14,6 @@ Matej: doda BroadInstitute gene sets, nove plugins v R knihovne miXGENE
 Do budoucna:
 import RNA-seq dat, nejlepe zahrnujici soucane mRNA a miRNA, vyuziti targets
 
-SVP:
-1. mluvil jsem s pani Bymovou ze studijniho oddeleni, prepsala u Vas SVP 
-na A4M36SVP, s indexem na studijni nemusite.
-2. zadani posilam nize, muzete navrhnout upravy, pote predam pani 
-Svobodove z nasi katedry k registraci.
-
 Dalsi schuzka:
 patek 4.10. v 10h
 
