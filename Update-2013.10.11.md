@@ -1,7 +1,7 @@
 Done:
 * Parsing SOFT format into probe expression table, probe <-> entrez_gene_id mapping.
 * Parsing and generation .gmt format, and basic support for gene sets.
-* PCA, SVM, Ttest and global test can be applied to arbitrary GSE (here is problem with sample classes, now we try to infer class from sample title as prefix ended by "_" or "," ). Small and good example [GSE25724](http://147.32.125.108:10330/experiment/299/ used entrez_gene_id units).
+* PCA, SVM, Ttest and global test can be applied to arbitrary GSE (here is problem with sample classes, now we try to infer class from sample title as prefix ended by "_" or "," ). Small and good example [GSE25724](http://147.32.125.108:10330/experiment/299/0 used entrez_gene_id units.
 * Routine update in UI: now configuration parameters can be grouped.
 * [Bugfix:] Context update is now atomic action.
 
