@@ -102,12 +102,6 @@ Design tool visualization
 ![Workflow example](https://raw.github.com/evilkost/miXGENE/master/docs/workflow_design/Workflow_example.png)
 
 
-Menu specification
-------------------
-* additional parameters for plugins
-* plugin help
-
-
 
 
 
