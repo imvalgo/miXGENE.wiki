@@ -1,6 +1,3 @@
-Formalni navrh
-==============
-
 Objects
 -------
 
