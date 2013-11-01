@@ -1,5 +1,6 @@
 * [[Tasks]]
 * [[R-notes]]
+* [[Workflow design]]
 
 ### Python statistical modules:
 * http://pandas.pydata.org/
