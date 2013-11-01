@@ -91,7 +91,7 @@ Plugins
 	* returns: ranking, result table
 
 
-Workflow design
+Design tool visualization
 ---------------
 ![Workflow definition](https://raw.github.com/evilkost/miXGENE/master/docs/workflow_design/Workflow_definition.png)
 
