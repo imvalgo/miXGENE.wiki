@@ -96,12 +96,12 @@ Plugins
 
 Workflow design
 ---------------
-![Workflow definition](https://github.com/evilkost/miXGENE/tree/master/docs/workflow_design/Workflow_definition.png)
+![Workflow definition](https://raw.github.com/evilkost/miXGENE/master/docs/workflow_design/Workflow_definition.png)
 
 Example
-![Workflow example](https://github.com/evilkost/miXGENE/blob/master/docs/workflow_design/Workflow_example.png)
 
-![](https://github.com/evilkost/miXGENE/tree/master/docs/workflow_design/Workflow_example.png)
+![Workflow example](https://raw.github.com/evilkost/miXGENE/master/docs/workflow_design/Workflow_example.png)
+
 
 Menu specification
 ------------------
