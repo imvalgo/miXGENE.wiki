@@ -2,6 +2,11 @@ Objects
 -------
 
 ### ExpressionSet
+
+[ExpressoinSet introduction](http://www.bioconductor.org/packages/release/bioc/vignettes/Biobase/inst/doc/ExpressionSetIntroduction.pdf)  by Seth Falcon et al.
+
+
+
 Dissecting an ExpressionSet object 
 http://telliott99.blogspot.cz/2011/08/dissecting-expressionset-object.html
 
@@ -92,7 +97,7 @@ Design tool visualization
 ---------------
 ![Workflow definition](https://raw.github.com/evilkost/miXGENE/master/docs/workflow_design/Workflow_definition.png)
 
-Example
+### Example
 
 ![Workflow example](https://raw.github.com/evilkost/miXGENE/master/docs/workflow_design/Workflow_example.png)
 
