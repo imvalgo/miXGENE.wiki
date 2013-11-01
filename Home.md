@@ -1,3 +1,6 @@
+![Old Logo](https://raw.github.com/evilkost/miXGENE/master/docs/xgene.jpeg)
+
+
 * [[Tasks]]
 * [[R-notes]]
 
