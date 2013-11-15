@@ -11,6 +11,7 @@ Next meeting: Fri 29th of November 10am
 # Previous tasks
 
 20.9.2013
+
 **Globalni:** migrovat gene set funkcni XGENE workflow s dvema platformami 
 na miXGENE
 
@@ -30,6 +31,7 @@ Dalsi schuzka:
 patek 4.10. v 10h
 
 11.9.2013
+
 Matej: summarizes and delivers R packages that form a meaningful XGENE workflow
 Valentin: implements an import of mRNA GSE from NCBI, implements a miXGENE workflow using packages from Matej
 Jiri: checks whether we can import mRNA, miRNA and methylation NCBI data that match
