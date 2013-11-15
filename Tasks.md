@@ -1,5 +1,15 @@
 # Actual task
+15.11.2013
+**Valentin:** 1. ongoing task: XGENE workflow management -- implementation of workflow system with functionality identical to the original XGENE (the first input block has already been done + infrastructure), 2. review: XGENExmiXGENE comparison (programming tools/platforms, functions) bioinformatics workflow management systems (overview, inspiration)
 
+**Matej:** 1. specification of future diploma theses that develop current implmentation, 2. plugin overview page
+
+Review draft: Fri 22th of November
+Next meeting: Fri 29th of November 10am 
+
+# Previous tasks
+
+20.9.2013
 **Globalni:** migrovat gene set funkcni XGENE workflow s dvema platformami 
 na miXGENE
 
@@ -18,8 +28,7 @@ import RNA-seq dat, nejlepe zahrnujici soucane mRNA a miRNA, vyuziti targets
 Dalsi schuzka:
 patek 4.10. v 10h
 
-# Previous tasks
-
+11.9.2013
 Matej: summarizes and delivers R packages that form a meaningful XGENE workflow
 Valentin: implements an import of mRNA GSE from NCBI, implements a miXGENE workflow using packages from Matej
 Jiri: checks whether we can import mRNA, miRNA and methylation NCBI data that match
