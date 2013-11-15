@@ -1,6 +1,7 @@
 # Actual task
 15.11.2013
-**Valentin:** 1. ongoing task: XGENE workflow management -- implementation of workflow system with functionality identical to the original XGENE (the first input block has already been done + infrastructure), 2. review: XGENExmiXGENE comparison (programming tools/platforms, functions) bioinformatics workflow management systems (overview, inspiration)
+
+**Valentin:** 1. ongoing task: XGENE workflow management -- implementation of workflow system with functionality identical to the original XGENE (the first input block has already been done + infrastructure), 2. review: XGENE x miXGENE comparison (programming tools/platforms, functions) bioinformatics workflow management systems (overview, inspiration)
 
 **Matej:** 1. specification of future diploma theses that develop current implmentation, 2. plugin overview page
 
