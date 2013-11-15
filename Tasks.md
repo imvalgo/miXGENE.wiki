@@ -6,6 +6,7 @@
 **Matej:** 1. specification of future diploma theses that develop current implmentation, 2. plugin overview page
 
 Review draft: Fri 22th of November
+
 Next meeting: Fri 29th of November 10am 
 
 # Previous tasks
