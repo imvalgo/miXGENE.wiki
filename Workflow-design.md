@@ -51,7 +51,7 @@ note: the minimal ExpressionSet object can be initialized by a gene expression m
 
 Plugins
 -------
-The plugin definition is here [here](https://github.com/evilkost/miXGENE/wiki/Mixgene-plugins).
+The plugin definition is [here](https://github.com/evilkost/miXGENE/wiki/Mixgene-plugins).
 
 Design tool visualization
 ---------------
