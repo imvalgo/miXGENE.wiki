@@ -2,7 +2,7 @@
 [[Cross validation in Python and R]]
 
 
-### Plugin specification
+### Plugin specifications
 
 **GEO plugin**
 
@@ -11,7 +11,8 @@ out:
 tests:
 available options:
 
-** PCA plugin **
+**PCA plugin**
+
 in:
 out:
 tests:
