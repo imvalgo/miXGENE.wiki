@@ -1,10 +1,8 @@
-# Meta plugins
+### Meta plugins
 [[Cross validation in Python and R]]
 
-# Plugin properties
+### Plugin definitions
 
-Plugins
--------
 * load gene expression data
 	* collapse into gene symbols or ENTREZ IDs
 	* normalize data
