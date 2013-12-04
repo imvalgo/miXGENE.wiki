@@ -3,6 +3,7 @@
 
 
 ### Plugin specifications
+[Preliminary proposal](https://github.com/evilkost/miXGENE/wiki/Workflow-design#plugins)
 
 **GEO plugin**
 
