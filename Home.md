@@ -1,6 +1,7 @@
 * [[Tasks]]
 * [[R-notes]]
 * [[Workflow design]]
+* [[XGENE plugins]]
 
 ### Python statistical modules:
 * http://pandas.pydata.org/
