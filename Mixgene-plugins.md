@@ -4,7 +4,7 @@
 
 ### Plugin specification
 
-** GEO plugin **
+**GEO plugin**
 
 in:
 out:
