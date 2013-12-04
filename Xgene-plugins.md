@@ -1,7 +1,7 @@
 Plugins
 =======
 
-**NOTE:** The bold items are no longer supported in the miXGENE.
+**NOTE:** The bold items aren't supported in the miXGENE.
 
 ML
 * Decision Tree
