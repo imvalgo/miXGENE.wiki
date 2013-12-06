@@ -1,4 +1,13 @@
 # Actual task
+6.12.2013
+
+**Valentin:** 1. ongoing task: XGENE workflow -- implement and show a simple workflow that contains cross-validation, focus on workflow configuration tools (scopes, validity checks, block inputs and outputs, running workflow), 2. thesis draft: workflow management description + ongoing review of workflow management systems and miXGENE x XGENE
+
+**Matej:** finish plugin overview page (provide links to Python/R libraries or actual implementations relevant to the individual plugins)
+
+Next meeting: Tue 17th of December 1pm 
+
+# Previous tasks
 15.11.2013
 
 **Valentin:** 1. ongoing task: XGENE workflow management -- implementation of workflow system with functionality identical to the original XGENE (the first input block has already been done + infrastructure), 2. review: XGENE x miXGENE comparison (programming tools/platforms, functions) bioinformatics workflow management systems (overview, inspiration)
@@ -8,8 +17,6 @@
 Review draft: Fri 22th of November
 
 Next meeting: Fri 29th of November 10am 
-
-# Previous tasks
 
 20.9.2013
 
