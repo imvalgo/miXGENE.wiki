@@ -1,9 +1,4 @@
-### Meta plugins
-[[Cross validation in Python and R]]
-
-
-### Plugin specifications
-[Preliminary proposal](https://github.com/evilkost/miXGENE/wiki/Workflow-design#plugins)
+[Preliminary proposal of plugin specifications.](https://github.com/evilkost/miXGENE/wiki/Workflow-design#plugins)
 
 
 ### Machine learning
