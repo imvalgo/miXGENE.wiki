@@ -1,5 +1,5 @@
 ### Javascript-based miXGENE workflow configurator
-(A system for a workflow configuration.)
+(A system for the workflow configuration.)
 * Enables intelligently and automatically generated configuration dialogs for plugins.
 * Interactive designer tool for workflows.
 * Intelligent "Update result" functionality
