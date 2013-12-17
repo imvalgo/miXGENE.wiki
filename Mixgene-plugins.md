@@ -6,7 +6,6 @@
 [Preliminary proposal](https://github.com/evilkost/miXGENE/wiki/Workflow-design#plugins)
 
 
-
 ### Machine learning
 
 NOTE: legacy implementation: ML_* at http://ida.felk.cvut.cz/svn/research/inspol05-09/pathways/blb/plugins/ 
@@ -62,6 +61,27 @@ options:
 
 results:
 * model, visualized tree, (acc)
+
+
+### Statistical tests
+
+##### One-way (parametric and non-parametric) ANOVA 
+Current mplementation: R-miXGENE
+
+Options: 
+* statistical correction method
+
+Results: - 
+
+##### Global test
+
+Implementation: R
+
+Options: 
+* statistical correction method
+
+Results: - 
+
 
 ### Meta plugins
 Ref: A.M.Molinaro,R.Simon,and R.M. Pfeiffer, “Prediction error estimation: a comparison of resampling methods,” Bioin- formatics, vol. 21, no. 15, pp. 3301–3307, 2005.
