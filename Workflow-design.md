@@ -17,6 +17,7 @@ contains:
 
 * assayData (gene expression matrix FxS) 
 * phenotypeData (qualitative and quantitative data SxV) + metadata
+     * also contains "class" named as  "User_class"
 * annotation (e.g., hgu95v2)
 * featureData
 * experimentData (minimum information about microarray experiment)
@@ -33,6 +34,7 @@ methods:
 note: the minimal ExpressionSet object can be initialized by a gene expression matrix only.
 
 ### Dependent variable (class)
+(obsolete)
 * type: qualitative, quantitative
 * 1xS
 
