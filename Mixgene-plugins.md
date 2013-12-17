@@ -72,9 +72,9 @@ Implementation:
 options:
 * s	:split percentage
 
-FIXME: results:
+results: EStr, EStt
 
-##### Bootstrap
+##### FIXME: Bootstrap
 Implementation: 
 
 options:
@@ -133,18 +133,16 @@ options:
 		* Without remembering order of features. 
 			* Returns rank of top-n features
 
-FIXME: results: 
+results: ES, ranking
 
 
 ### Data acquisition
 ##### GEO downloader
 Implementation: 
 
-Options:
+Options: 
 
-Results: 
-
-FIXME: how to define class — sample assignment?
+Results: ES 
 
 
 ### Normalization
@@ -158,23 +156,17 @@ Implementation:  R
 
 options: -
 
-results:
+results: ES
 
 
 ### Missing and outlier managment
 
-##### TODO: Remove features due to missing values
+##### Remove features due to missing values
 Implementation:
 
-options: 
+options: -
 
-results: 
+results: ES
 
 ### Feature filtering
 
-##### TODO: Keep features defined by a gene sets
-Implementation:
-
-options: 
-
-results: 
