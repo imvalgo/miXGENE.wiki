@@ -3,6 +3,8 @@
 * [[Workflow design]]
 * [[XGENE plugins]]
 * [[miXGENE plugins]]
+* [[Work proposals]]
+
 
 ### Python statistical modules:
 * http://pandas.pydata.org/
