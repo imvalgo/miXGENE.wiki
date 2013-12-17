@@ -5,7 +5,7 @@
 * Intelligent "Update result" functionality
 
 
-### Grid based execution system
+### Grid-based workflow execution
 * Make a review about third-party workflow management systems.
 * Select the best system and incorporate it into miXGENE.
 * The goal is to connect miXGENE with a grid.
