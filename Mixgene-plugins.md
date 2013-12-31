@@ -70,7 +70,7 @@ Results: -
 
 ##### Global test
 
-Implementation: R
+R Example: [[Global test example|here]]
 
 Options: 
 * statistical correction method
