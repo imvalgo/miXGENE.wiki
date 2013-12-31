@@ -1,4 +1,3 @@
-
 library(globaltest) # load a package with the function global test
 
 
