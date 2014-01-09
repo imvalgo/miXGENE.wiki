@@ -1,11 +1,11 @@
-## Blocks
+# Blocks
 
 Block is a complex object that bind user interface with major experiment steps. There is no predefined experiment sctructure, user choose appropriate block from available pallet. By defining
 Internally each block consist of multiply action, states and user input processing. Blocks can be splitted in a few groups by its purpose. 
 
 #### Main __Block types__:
 
-* Data inputs - file upload, gene set picker, GEO fetch, ...
+* [Data inputs](blocks/Data-inputs) - file upload, gene set picker, GEO fetch, ...
 * Data conversion - dealing with missing data, normalisatioon, unit conversions
 * Classifier - creates model from annotated data set, possible also compute classification error
 * Analizer - apllies classifier model on data to find precision or other properties
@@ -32,6 +32,10 @@ Internally each block consist of multiply action, states and user input processi
 * Input ports - defines data flow by binding block the inputs to exported variables of visible blocks in the current scope.
 * Block parameters - specific settings for block. Can have default values, be requiered or not
 * Block specific elements
+
+
+# 
+
 
 
 
