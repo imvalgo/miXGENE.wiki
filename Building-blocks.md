@@ -5,7 +5,7 @@ Internally each block consist of multiply action, states and user input processi
 
 #### Main __Block types__:
 
-* [Data inputs](blocks/Data-inputs) - file upload, gene set picker, GEO fetch, ...
+* [Data inputs](Blocks-data-inputs) - file upload, gene set picker, GEO fetch, ...
 * Data conversion - dealing with missing data, normalisatioon, unit conversions
 * Classifier - creates model from annotated data set, possible also compute classification error
 * Analizer - apllies classifier model on data to find precision or other properties
@@ -35,7 +35,6 @@ Internally each block consist of multiply action, states and user input processi
 
 
 # 
-
 
 
 
