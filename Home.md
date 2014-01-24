@@ -4,6 +4,8 @@
 * [[XGENE plugins]]
 * [[miXGENE plugins]]
 * [[Work proposals]]
+* [[Building blocks ]]
+* [[Experiment execution ]]
 
 
 ### Python statistical modules:
