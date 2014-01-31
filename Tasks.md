@@ -1,4 +1,14 @@
 # Actual task
+31.1.2014
+CBMS paper, miXGENE -- a web tool for integrative gene expression data analysis using prior knowledge 
+
+**Valentin:** 1. workflow automated execution implementation -- the last steps, 2. user's data import -- including phenotypes in external file and platform annotation, 3. SubAgg and SVDAgg implementation.
+
+**Matej:** 1. 2 pictures that exemplify a particular workflow (2 different ways of CV meta-plugin), share with Valentin, 2. CBMS paper outline, collection of the earlier texts relevant to the topic, 3. a section on workflow management, 4. a section on GE classification with prior knowledge.
+
+Next meeting: Fri 7th of February 10am 
+
+# Previous tasks
 6.12.2013
 
 **Valentin:** 1. ongoing task: XGENE workflow -- implement and show a simple workflow that contains cross-validation, focus on workflow configuration tools (scopes, validity checks, block inputs and outputs, running workflow), 2. thesis draft: workflow management description + ongoing review of workflow management systems and miXGENE x XGENE
@@ -7,7 +17,6 @@
 
 Next meeting: Tue 17th of December 1pm 
 
-# Previous tasks
 15.11.2013
 
 **Valentin:** 1. ongoing task: XGENE workflow management -- implementation of workflow system with functionality identical to the original XGENE (the first input block has already been done + infrastructure), 2. review: XGENE x miXGENE comparison (programming tools/platforms, functions) bioinformatics workflow management systems (overview, inspiration)
