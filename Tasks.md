@@ -1,5 +1,6 @@
 # Actual task
 31.1.2014
+
 CBMS paper, miXGENE -- a web tool for integrative gene expression data analysis using prior knowledge 
 
 **Valentin:** 1. workflow automated execution implementation -- the last steps, 2. user's data import -- including phenotypes in external file and platform annotation, 3. SubAgg and SVDAgg implementation.
