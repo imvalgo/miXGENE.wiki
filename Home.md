@@ -7,7 +7,7 @@
 * [[Building blocks ]]
 * [[Experiment execution ]]
 * [[Changes ]]
-
+* [[Challenges]]
 
 ### Python statistical modules:
 * http://pandas.pydata.org/
