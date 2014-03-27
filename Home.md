@@ -8,6 +8,7 @@
 * [[Experiment execution ]]
 * [[Changes ]]
 * [[Challenges]]
+* [[Testing]]
 
 ### Python statistical modules:
 * http://pandas.pydata.org/
