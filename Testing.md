@@ -13,4 +13,4 @@ N: note
    * N: The option enabling change class or remove a sample should be more intuitive.
 
 ### Linear SVM Classifier 
-* W: y contains new labels: [ nan nan nan nan nan nan ...
+* W: Classification with improperly assigned sample class stops with an error  "y contains new labels: [ nan nan nan nan nan nan ..." 
