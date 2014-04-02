@@ -22,7 +22,7 @@
 
 
 
-===Results visualization/printing
+### Results visualization/printing
 * W: It's not possible to print results from learned classifier when we don't use any ResultsContainer.
 * W: Input variable is named "results_container". I: "Input data"
 
