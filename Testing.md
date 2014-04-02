@@ -27,7 +27,7 @@
 
 ### k-fold CV
 * I: Rename "New input field" to, e.g., "Define new input variable".
-* B: Unable to remove a output variable.
+* B: Unable to remove an output variable.
 
 
 
