@@ -18,8 +18,7 @@
    1. Set incorrectly an option in  "Linear SVM Classifier" (e.g., "Tolerance for stopping criteria "=-0.0001).
    2. Execute the workflow using "Run Experiment" in the top of the page (global).
    3. There is no information about error in block's execution !
-   4. Click on block's "Run block", this action causes an error without possibility to reset this error state.
-
+   4. Click on block's "Run block", this action causes an error without possibility to reset this error state. (When page is refreshed, the problem disappears.)
 
 
 ### Results visualization/printing
