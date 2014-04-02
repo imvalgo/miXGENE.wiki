@@ -1,8 +1,8 @@
-S: proposed solution
-B: bug
-W: strange behaviour 
-I: suggested ideas
-N: note
+* S: proposed solution
+* B: bug
+* W: strange behaviour 
+* I: suggested ideas
+* N: note
 
 ### Upload dataset
 
@@ -14,3 +14,18 @@ N: note
 
 ### Linear SVM Classifier 
 * W: Classification with improperly assigned sample class stops with an error  "y contains new labels: [ nan nan nan nan nan nan ..." 
+* B: Strange behaviour of wrongly configured block block.
+   1. set incorrectly an option in  "Linear SVM Classifier" (e.g., "Tolerance for stopping criteria "=-0.0001).
+   2. Execute the workflow using "Run Experiment" in the top of the page (global).
+   3. There is no information about error in block's execution !
+   4. Click on block's "Run block"; this action causes an error without possibility to reset this error state.
+
+
+
+===Results visualization/printing
+* W: It's not possible to print results from learned classifier when we don't use any ResultsContainer.
+* W: Input variable is named "results_container". I: "Input data"
+
+
+
+
