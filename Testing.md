@@ -25,6 +25,9 @@
 * W: It's not possible to print results from learned classifier when we don't use any ResultsContainer.
 * W: Input variable is named "results_container". I: "Input data"
 
+### k-fold CV
+* I: Rename "New input field" to, e.g., "Define new input variable".
+* B: Unable to remove a output variable.
 
 
 
