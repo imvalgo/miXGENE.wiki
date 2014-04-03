@@ -1,3 +1,4 @@
+* [[Diploma thesis notes]]
 * [[Tasks]]
 * [[R-notes]]
 * [[Workflow design]]
