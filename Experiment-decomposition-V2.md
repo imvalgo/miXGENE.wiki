@@ -13,6 +13,16 @@ From the abstract point of view, __scope__ encapsulate a workflow graph (DAG). _
 Most of the blocks produces variables. Each variable has __data type__ and assigned to the particular scope.
 Variable can be bound to the input port of the complimentary data type it is __visible__ by the target port block.
 
+## Execution
+Three options:
+
+1. Run single non-meta block
+1. Run entire experiment ( or run global scope)
+1. Run some meta-block (or run sub-scope)
+
+The main addition of V2 is to introduce __scope execution token__. New token should be issued when some scope begins to execute. Changeable block parts and output variables should unique for pair (Experiment, Token).
+
+
 ***
 
 #Data models
@@ -27,6 +37,7 @@ Simple handle to scope
 Scope variables represent results of block execution.
 * parent block
 * parent scope
+* execution token or None for prototype
 * variable name
 * variable type
 * readiness state
@@ -45,17 +56,12 @@ Blocks is surely the most complex entity in the miXGENE system. Here we split it
 * Block parameters mutated into input ports
 * Data bindings
 * User provided parameters values
+* Produced scope variables
 
 #### Runtime configuration
 * FSM state 
-* Block field changeable by its methods
-* Produced scope variables
+* Block field changeable by its methods (but without the user access)
+* execution token or None for prototype
 
 ***
 
-## Execution
-Three options:
-
-1. Run single non-meta block
-1. Run entire experiment ( or run global scope)
-1. Run some meta-block (or run sub-scope)
