@@ -3,10 +3,8 @@
 * [[Experiment execution ]]
 * [[Workflow design]]
 
-
 * [[XGENE plugins]]
 * [[miXGENE plugins]]
-
 
 * [[Work proposals]]
 * [[Challenges]]
