@@ -1,12 +1,16 @@
 * [[Experiment-decomposition-V2]]
-* [[Workflow design]]
-* [[XGENE plugins]]
-* [[miXGENE plugins]]
-* [[Work proposals]]
 * [[Building blocks ]]
 * [[Experiment execution ]]
+* [[Workflow design]]
+
+
+* [[XGENE plugins]]
+* [[miXGENE plugins]]
+
+
+* [[Work proposals]]
 * [[Challenges]]
-* [[Testing]]
+
 * [[R-notes]]
 
 ### Python statistical modules:
