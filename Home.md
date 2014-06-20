@@ -1,6 +1,4 @@
 * [[Experiment-decomposition-V2]]
-* [[Tasks]]
-* [[R-notes]]
 * [[Workflow design]]
 * [[XGENE plugins]]
 * [[miXGENE plugins]]
@@ -9,6 +7,7 @@
 * [[Experiment execution ]]
 * [[Challenges]]
 * [[Testing]]
+* [[R-notes]]
 
 ### Python statistical modules:
 * http://pandas.pydata.org/
