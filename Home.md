@@ -15,3 +15,4 @@
 * http://pandas.pydata.org/
 * http://statsmodels.sourceforge.net/
 * http://scikit-learn.org/stable/
+* http://nimfa.biolab.si/
