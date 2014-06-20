@@ -12,6 +12,13 @@ From the abstract point of view, __scope__ encapsulate a workflow graph (DAG). _
 
 Most of the blocks produces variables. Each variable has __data type__ and assigned to the particular scope.
 Variable can be bound to the input port of the complimentary data type it is __visible__ by the target port block.
+### Visibility 
+
+Each blocks lies in some scope. Most general one __root__ is created by experiment. Nested scopes are created by *meta* blocks like cross-validation. 
+
+If block provides a variable it is *visible* in the block scope and any nested sub-scope.
+User can bind variables *visible* to the input ports. 
+
 
 ## Execution
 Three options:
