@@ -7,7 +7,6 @@
 * [[Work proposals]]
 * [[Building blocks ]]
 * [[Experiment execution ]]
-* [[Changes ]]
 * [[Challenges]]
 * [[Testing]]
 
