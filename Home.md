@@ -5,7 +5,6 @@
 
 * [[XGENE plugins]]
 * [[miXGENE plugins]]
-
 * [[Work proposals]]
 * [[Challenges]]
 
