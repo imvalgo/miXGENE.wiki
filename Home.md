@@ -1,4 +1,4 @@
-* [[Diploma thesis notes]]
+* [[Experiment-decomposition-V2]]
 * [[Tasks]]
 * [[R-notes]]
 * [[Workflow design]]
