@@ -3,11 +3,11 @@ Execute the same block instances in parallel independently by introduction of __
 
 ## Block instance hierarchy
 
-1. Block class (**BC**)
+1. Block class (**BC**)  
     *init block class*
-1. Block instance (**BI**) <-- user configuration 
+1. Block instance (**BI**) <-- user configuration  
     *create a copy of BI with real token* 
-1. Execution time block instance (**EBI**) <-- execution token
+1. Execution time block instance (**EBI**) <-- execution token  
 
 > For manual execution we should provide some "initial" token, still tricky with meta-blocks, since internal scope will be executed automatically.
 
